@@ -7,7 +7,7 @@ using SPTarkov.Server.Core.Models.Spt.Mod;
 //====================================================================================================================//
 public record ModMetadata : IModMetadata //AbstractModMetadata
 {
-    public string ModGuid { get; init; } = "com.NoTDifficult.MiyukiPropsDealer";
+    public string ModGuid { get; init; } = "spt-miyuki-props-dealer";
     public string Name { get; init; } = "MiyukiPropsDealer";
     public string Author { get; init; } = "NoTDifficult";
     public List<string>? Contributors { get; init; } = [];
