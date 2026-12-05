@@ -1,3 +1,9 @@
+3.0.1
+
+- fix GUID Match
+
+---
+
 3.0.0
 
 - Upd to SPT 4.1.6
