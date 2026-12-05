@@ -1,6 +1,7 @@
 3.0.1
 
 - fix GUID Match
+- add 20x1mm toy gun in trader
 
 `SPOILER.`
 `Secret ammunition will be unlocked after completing certain tasks; at the moment, they are available for testing, and later I will hide them.`
