@@ -1,33 +1,39 @@
-﻿using SPTarkov.Server.Core.Models.Utils;
-
+﻿//====================================================================================================================//
+//=================================== By NoT-Difficult! ==============================================================//
+//====================================================================================================================//
+using SPTarkov.Common.Models.Logging;
+//using SPTarkov.Server.Core.Models.Utils;
+//====================================================================================================================//
 namespace MiyukiPropsDealer.Utils;
-
+//====================================================================================================================//
 public static class Logging
 {
-    static string prefix = "[NoTDifficult_MiyukiPropsDealer] ";
+    static readonly string Prefix = "[NoTDifficult_MiyukiPropsDealer] ";
     
-    public static void Log(ISptLogger<MPDBasicModInfo> log, string message)
+    public static void Log(ISptLogger<MpdBasicModInfo> log, string message)
     {
-        log.LogWithColor(prefix + message, SPTarkov.Server.Core.Models.Logging.LogTextColor.Magenta);
+        //log.LogWithColor(prefix + message, SPTarkov.Server.Core.Models.Logging.LogTextColor.Magenta);
+        log.LogWithColor(Prefix + message);
     }
 
-    public static void Warning(ISptLogger<MPDBasicModInfo> log, string message)
+    public static void Warning(ISptLogger<MpdBasicModInfo> log, string message)
     {
-        log.Warning(prefix + message);
+        log.Warning(Prefix + message);
     }
 
-    public static void Info(ISptLogger<MPDBasicModInfo> log, string message)
+    public static void Info(ISptLogger<MpdBasicModInfo> log, string message)
     {
-        log.Info(prefix + message);
+        log.Info(Prefix + message);
     }
 
-    public static void Error(ISptLogger<MPDBasicModInfo> log, string message)
+    public static void Error(ISptLogger<MpdBasicModInfo> log, string message)
     {
-        log.Error(prefix + message);
+        log.Error(Prefix + message);
     }
 
-    public static void Success(ISptLogger<MPDBasicModInfo> log, string message)
+    public static void Success(ISptLogger<MpdBasicModInfo> log, string message)
     {
-        log.Success(prefix + message);
+        log.Success(Prefix + message);
     }
 }
+//====================================================================================================================//
