@@ -1,3 +1,13 @@
+3.0.0
+
+- Upd to SPT 4.1.6
+- New trader img (new year 2027)
+
+`At the moment, that’s all :\ `
+`I need time to continue the plot.`
+
+---
+
 2.0.2
 
 - fix quest №7
