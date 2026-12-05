@@ -58,7 +58,7 @@
 2. Extract the zip so that `Miyuki-props-dealer` ends up in:
    
    ```
-   SPT/user/mods/Miyuki-props-dealer
+   SPT_Runtime/user/mods/Miyuki-props-dealer
    ```
 
 ## important!
