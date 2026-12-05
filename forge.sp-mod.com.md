@@ -3,7 +3,7 @@
 
 ## Trader
 
-![prev](https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/image/MPDStory.png)
+![prev](https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/image/MPDStory.png)
 
 > # character information
 
@@ -29,7 +29,7 @@
 
 ## What This Mod Does?
 
-![prev](https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/image/Prev.jpg)
+![prev](https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/image/Prev.jpg)
 
 > This mod adds different objects to the game, created for entertainment purposes. 
 > Suitable for those who want to shoot some videos as props.
@@ -39,7 +39,7 @@
 
 ## Props list
 
-![prev](https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/image/item101prev.jpg)
+![prev](https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/image/item101prev.jpg)
 
 > ### My items have MPD prefixes for a quick search
 
