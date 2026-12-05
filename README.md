@@ -4,7 +4,7 @@
 <div>
    <h1>
        <p>
-            <img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/image/MPDStory.png" align="left" "> 
+            <img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/image/MPDStory.png" align="left" "> 
           <br><br>
             <img alt="" src="https://img.shields.io/github/v/release/notdifficult/SPT-Miyuki-props-dealer?style=flat-square&logo=github&labelColor=40405f&color=66ccff" />
             <img alt="" src="https://img.shields.io/github/downloads/notdifficult/SPT-Miyuki-props-dealer/total?style=flat-square&logo=github&labelColor=40405f&color=66ccff" />
