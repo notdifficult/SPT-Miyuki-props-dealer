@@ -8,6 +8,7 @@
 - add MPD secret AMMO 9x39
 - add MPD secret AMMO 9x18
 - add MPD secret AMMO 9x19
+- add MPD secret AMMO 20x1
 - add MPD secret AMMO 5.45x39
 - add MPD secret AMMO 7.62x51
 - add MPD secret AMMO 7.62x39
