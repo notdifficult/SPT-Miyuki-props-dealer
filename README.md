@@ -1,5 +1,5 @@
-# Miyuki props dealer [SPT 4.0.13](https://www.sp-tarkov.com/) 
-(This is [Escape from Tarkov](https://www.escapefromtarkov.com) [SPT Server Plugin](https://www.sp-tarkov.com/) )
+# Miyuki props dealer [SPT 4.1.6](https://sp-mod.com) 
+(This is [Escape from Tarkov](https://www.escapefromtarkov.com) [SPT Server Plugin](https://sp-mod.com) )
 
 <div>
    <h1>
@@ -16,7 +16,7 @@
 
    > - [Main page](README.md) < You here
 >    - 
-   > - [Description of the mod](forge.sp-tarkov.com.md)
+   > - [Description of the mod](forge.sp-mod.com.md)
 >    - 
    > - [History in English](StoryEN.md)
 >    - 
@@ -33,16 +33,16 @@
 
 ## Requirements for building
 
-- [SPT](https://www.sp-tarkov.com/) **4.0.13** or compatible
-- [.NET 9 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0) (for building from source)
+- [SPT](https://sp-mod.com/) **4.1.6** or compatible
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) (for building from source)
 - Minimum [Rider](https://www.jetbrains.com/rider/) version required: 2024.3
 
 ## How to build
 - Download `main` 
 - Open `./Server/Miyuki-props-dealer.sln` In `Rider`
 - Press BuildSolution `F5` 
-- Mod create >> `./Server/!release/SPT/user/mods/Miyuki-props-dealer/Miyuki-props-dealer.dll` <<
-- Copy folder`./Server/!release/SPT` in EFT SPT Folder `./Escape from Tarkov/SPT`
+- Mod create >> `./Server/!release/SPT_Runtime/user/mods/Miyuki-props-dealer/Miyuki-props-dealer.dll` <<
+- Copy folder`./Server/!release/SPT_Runtime` in EFT SPT Folder `./Escape from Tarkov/SPT_Runtime`
 
 ## Mod Resources and info
 
