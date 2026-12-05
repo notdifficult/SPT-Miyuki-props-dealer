@@ -6,6 +6,7 @@
 `Secret ammunition will be unlocked after completing certain tasks; at the moment, they are available for testing, and later I will hide them.`
 - add MPD secret AMMO 9x39
 - add MPD secret AMMO 9x18
+- add MPD secret AMMO 9x19
 - add MPD secret AMMO 5.45x39
 - add MPD secret AMMO 7.62x51
 - add MPD secret AMMO 7.62x39
