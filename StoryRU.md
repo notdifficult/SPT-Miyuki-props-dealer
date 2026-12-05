@@ -21,7 +21,7 @@
 # Глава первая: Знакомство с Миюки.
 `Q_000` знакомство (0.20 REP 0 XP)
 ---
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a30a15f30aeb083bdea48be.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a30a15f30aeb083bdea48be.png" width="768" height="432"> 
 
 `[Вы бродили по таможне и решили зайти в здание, вы поднялись на второй этаж и зашли в дальнюю комнату]`
 
@@ -50,7 +50,7 @@
 ---
 `Q_001` диалог (0.25 REP 1500 XP)
 ---
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a30d0e9937ed3ced76c9488.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a30d0e9937ed3ced76c9488.png" width="768" height="432"> 
 
 - Ну, значит слушай...
   
@@ -71,7 +71,7 @@
 ---
 `Q_002` Первое задание (0.30 REP 3000 XP)
 ---
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a31f49ebdc4479f88db51d7.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a31f49ebdc4479f88db51d7.png" width="768" height="432"> 
 
 - Это место мне нравится, но меня постоянно беспокоят.
 
@@ -92,7 +92,7 @@
 ---
 `Q_003` Снабжение склада №1 (0.40 REP 5500 XP)
 ---
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a3213a36f1d71ace3d81c45.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a3213a36f1d71ace3d81c45.png" width="768" height="432"> 
 
 - О-о-о ты вернулся, выглядишь хорошо.
 
@@ -115,7 +115,7 @@
 ---
 `Q_004` Присвоение имущества №1 (0.45 REP 7000 XP)
 ---
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a3215fd0ba3cb99405055f8.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a3215fd0ba3cb99405055f8.png" width="768" height="432"> 
 
 - Смотри какая красотка и совсем никому не нужна, ей бы немного ласки и в добрые руки.
 
@@ -138,7 +138,7 @@
 ---
 `Q_005` Снабжение склада №2 (0.50 REP 8500 XP)
 ---    
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a3219c3f6accaab1e461d31.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a3219c3f6accaab1e461d31.png" width="768" height="432"> 
 
 - Так, а теперь... Пока мы сюда ехали, я видела еще одного пациента.
 
@@ -165,7 +165,7 @@
 ---
 `Q_006` Присвоение имущества №2 (0.55 REP 10000 XP)
 ---   
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32181cc026373af1c2c653.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32181cc026373af1c2c653.png" width="768" height="432"> 
 
 - А вот очередной пациент! Нравится?
 
@@ -190,7 +190,7 @@
 ---
 `Q_007` Сервис и обслуживание (0.60 REP 11500 XP)
 ---   
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad93052fe6a00e2eec26.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad93052fe6a00e2eec26.png" width="768" height="432"> 
 
 - Эй!
 
@@ -217,7 +217,7 @@
 ---
 `Q_008` Осмотр фуры (0.65 REP 13000 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ada233a3bdb64c54ac12.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ada233a3bdb64c54ac12.png" width="768" height="432"> 
 
 - Хэй, ты вернулся
 
@@ -244,7 +244,7 @@
 ---
 `Q_009` Ремонт фуры (0.70 REP 14500 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32adc16f7f62269975267e.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32adc16f7f62269975267e.png" width="768" height="432"> 
 
 - Посмотри, может еще что-то сломалось там, потом приходи.
  
@@ -267,7 +267,7 @@
 ---
 `Q_010` Логистика подготовка (0.75 REP 16000 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32adcedaf5d75358b38d33.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32adcedaf5d75358b38d33.png" width="768" height="432"> 
 
 - Привет пойдем за мной...
 
@@ -290,7 +290,7 @@
 ---
 `Q_011` Логистика сбор (0.80 REP 17500 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad691497cb4d0a333928.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad691497cb4d0a333928.png" width="768" height="432"> 
 
 - Попробуй найди все необходимое, я буду ждать тебя.
 
@@ -305,7 +305,7 @@
 ---
 `Q_012` логистика активация (0.85 REP 19000 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad548763604510f8f6a1.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad548763604510f8f6a1.png" width="768" height="432"> 
 
 - Давай ты вставишь комплектующие, а я подключу провода?
 
@@ -323,7 +323,7 @@
 ---
 `Q_013` Небольшая беда (0.90 REP 20500 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad47bc22f415bb58bbe4.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad47bc22f415bb58bbe4.png" width="768" height="432"> 
 
 `[вы подходите к базе Миюки и слышите как с грохотом, что-то несется к вам]`
 
@@ -359,7 +359,7 @@
 ---
 `Q_014` Первый заказ (0.95 REP 22000 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad3374e07d2cfe17fdd0.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad3374e07d2cfe17fdd0.png" width="768" height="432"> 
 
 - Привет, я не сомневалась, что ты придешь
 
@@ -383,7 +383,7 @@
 ---
 `Q_100` Конец первой главы (1.00 REP 30500 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad0f080bc795acf8fc4d.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32ad0f080bc795acf8fc4d.png" width="768" height="432"> 
 
 `[Вы завершили первую главу]`
 
@@ -401,7 +401,7 @@
 ---
 `Q_101` Разведка лабы (1.05 REP 32000 XP)
 --- 
-<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/main/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32adcedaf5d75358b38.png" width="768" height="432"> 
+<img src="https://raw.githubusercontent.com/notdifficult/SPT-Miyuki-props-dealer/4.1.6/Server/!release/SPT/user/mods/Miyuki-props-dealer/db/CustomQuests/6a2b2d6fce04bf77dbda0df2/Images/6a32adcedaf5d75358b38.png" width="768" height="432"> 
 
 Готов? Значит слушай внимательно, я тебе дала карточку, для входа в лабу, она была нужна мне, что бы сбежать, не потеряй, она еще понадобится. Значит план такой, вечером иди к лабе, как только наступит 19 часов, открывай дверь карточкой и входи. Я тебе дам камеру, прогуляешься там, я понаблюдаю. Но будь осторожен, там серьезная охрана и скорее всего придется вступить в бой. Как будешь готов выходить, дерни рычаг, в комнате над парковкой, скорее всего тебя встретит серьезная охрана, береги голову! Прихвати с собой что-нибудь и беги сюда. Удачи тебе!",
 
