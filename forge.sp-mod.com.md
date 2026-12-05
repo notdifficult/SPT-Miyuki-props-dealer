@@ -51,6 +51,15 @@
 6. oiia cat
 7. `soon`
 
+> ### add MPD secret AMMO 
+1. 9x39
+2. 9x18
+3. 9x19
+4. 20x1
+5. 5.45x39
+6. 7.62x51
+7. 7.62x39
+
 ## Installation
 ![Installation](https://i.imgur.com/afNPjAw.gif)
 
