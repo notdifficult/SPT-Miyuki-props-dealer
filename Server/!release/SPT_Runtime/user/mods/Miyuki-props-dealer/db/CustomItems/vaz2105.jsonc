@@ -1,0 +1,105 @@
+{
+  "6a2873493e3cd24ec8344e1b": 
+  {
+    "itemTplToClone": "66572c82ad599021091c6118",
+    "parentId": "57864a3d24597754843f8721",
+    "handbookParentId": "5b47574386f77428ca22b2f1",
+
+    "overrideProperties": 
+    {
+      "ExaminedByDefault": true,
+      "Prefab": 
+      {
+          "path": "props/mpd_item_vaz2105.bundle",
+          "rcid": ""
+      },
+      "Width": 5,
+      "Height": 3,
+
+      "Weight": 976.00,
+      "StackMaxSize": 64
+    },
+
+    "locales": 
+    {
+      "en": 
+      {
+        "name": "MPD VAZ 2105",
+        "shortName": "VAZ 2105",
+        "description": "this is fcking russian car. Have you ever wanted to put a car in your pocket? Now you can afford it. weight is 976 kg. You'll need some kind of magic to take it with you)"
+      },
+      "ru": 
+      {
+        "name": "MPD ВАЗ 2105",
+        "shortName": "ВАЗ 2105",
+        "description": "Ты когда-нибудь хотел засунуть автомобиль в карман? Теперь ты это можешь себе позволить. вес — 976 кг. Тебе потребуеся какая то магия, что бы унести это с собой)"
+      }
+    },
+
+    "fleaPriceRoubles": 90000,
+    "handbookPriceRoubles": 90000,
+    "BackgroundColor": "blue",
+    "ItemSound": "generic",
+    "sizeHeight": 6,
+    "sizeWidth": 6,
+    "containType": [],
+    "lootFilter": [],
+
+    "addtoHideoutPosterSlots": false,
+    "addPosterToMaps": false,
+    "posterSpawnProbability": 0,
+    "addtoStatuetteSlots": true,
+    "addCaliberToAllCloneLocations": false,
+    "addtoStaticAmmo": false,
+    "staticAmmoProbability": 0,
+    "addtoBots": false,
+    "addtoSpecialSlots": true,
+    "addtoModSlots": false,
+    "modSlot": 
+    [
+      "mod_muzzle"
+    ],
+    "addtoHallOfFame": true,
+    "hallOfFameSlots": 
+    [
+      "bigTrophies",
+      "smallTrophies",
+      "dogTags"
+    ],
+      
+
+    "addtoGeneratorAsFuel": true,
+    "generatorFuelSlotStages": 
+    [
+      "1",
+      "2",
+      "3"
+    ],
+    "Resource": 100,
+    "LootExperience": 1850,
+    "MaxResource": 100,
+
+    "addtoEmptyPropSlots": false,
+    "emptyPropSlot": 
+    {
+
+    },
+
+
+    "addtoStaticLootContainers": true,
+
+    "staticLootContainers": 
+    [
+      {
+        "containerName": "LOOTCONTAINER_SAFE",
+        "probability": 4 
+      }
+    ],
+
+
+    "addtoSecureFilters": true,
+    "isRandomLootContainer": false,
+    "addtoTraders": false,
+    "traders": {}
+  }
+}
