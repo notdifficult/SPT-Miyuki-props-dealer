@@ -7,8 +7,8 @@ using System.Reflection;
 using SPTarkov.Server.Core.Helpers.Server;
 using WTTServerCommonLib.Models;
 //====================================================================================================================//
-namespace MiyukiPropsDealer
-{
+namespace MiyukiPropsDealer;
+
     [Injectable(TypePriority = OnLoadOrder.TraderRegistration + 3)]
     public class CommonLibTrader
     (
@@ -45,5 +45,5 @@ namespace MiyukiPropsDealer
             await Task.CompletedTask;
         }
     }
-}
+
 //====================================================================================================================//

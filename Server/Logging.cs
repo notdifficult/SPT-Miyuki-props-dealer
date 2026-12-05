@@ -10,7 +10,7 @@ public static class Logging
 {
     static readonly string Prefix = "[NoTDifficult_MiyukiPropsDealer] ";
     
-    public static void Log(ISptLogger<MpdBasicModInfo> log, string message)
+    /*public static void Log(ISptLogger<MpdBasicModInfo> log, string message)
     {
         //log.LogWithColor(prefix + message, SPTarkov.Server.Core.Models.Logging.LogTextColor.Magenta);
         log.LogWithColor(Prefix + message);
@@ -34,6 +34,6 @@ public static class Logging
     public static void Success(ISptLogger<MpdBasicModInfo> log, string message)
     {
         log.Success(Prefix + message);
-    }
+    }*/
 }
 //====================================================================================================================//

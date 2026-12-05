@@ -5,8 +5,8 @@ using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
 using System.Reflection;
 //====================================================================================================================//
-namespace MiyukiPropsDealer
-{
+namespace MiyukiPropsDealer;
+
     [Injectable(TypePriority = OnLoadOrder.Preload + 2)]
     public class CommonLibItem
     (
@@ -41,5 +41,5 @@ namespace MiyukiPropsDealer
             await Task.CompletedTask;
         }
     }
-}
+
 //====================================================================================================================//

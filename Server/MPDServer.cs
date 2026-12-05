@@ -15,11 +15,12 @@ using SPTarkov.Common.Models.Logging;
 //====================================================================================================================//
 namespace MiyukiPropsDealer;
 //====================================================================================================================//
-[Injectable(TypePriority = OnLoadOrder.PostLoad + 1)]
-public abstract class MpdBasicModInfo(
+[Injectable(TypePriority = OnLoadOrder.TraderRegistration + 1)]//[Injectable(TypePriority = OnLoadOrder.PostLoad + 1)]
+//public class MpdBasicModInfo(
+public class AddTraderWithAssortJson(
     ModHelper modHelper,
     ImageRouter imageRouter,
-    ISptLogger<MpdBasicModInfo> logger,
+    //ISptLogger<MpdBasicModInfo> logger,
     TraderConfig traderConfig,
     RagfairConfig ragfairConfig,
     TimeUtil timeUtil,
@@ -42,14 +43,14 @@ public abstract class MpdBasicModInfo(
         addCth.SetTraderUpdateTime(traderConfig, traderBase, timeUtil.GetHoursAsSeconds(1), timeUtil.GetHoursAsSeconds(2));
         
         ragfairConfig.Traders.TryAdd(traderBase.Id, true);                                                              // Add our trader to the config file, this lets it be seen by the flea market
-        { logger.Warning($"Trader {traderBase.Id} already in Rag fair config.");}
+        //{ logger.Warning($"Trader {traderBase.Id} already in Rag fair config.");}
         addCth.AddTraderWithEmptyAssortToDb(traderBase);
         
         //addCth.AddTraderToLocales(traderBase, "Miyuki", "Secret experiment number C416. developed at TerraGroup Labs.");
         
         var assort = modHelper.GetJsonDataFromFile<TraderAssort>(pathToMod, "db/Miyuki/assort.json");          // Get the assort data from JSON
         addCth.OverwriteTraderAssort(traderBase.Id, assort);                                                         // Save the data we loaded above into the trader we've made
-        logger.Info($"Trader {traderBase.Nickname} loaded successfully.");                                              // log 
+        //logger.Info($"Trader {traderBase.Nickname} loaded successfully.");                                              // log 
         
         return Task.CompletedTask;                                                                                      // Send back a success to the server to say our trader is good to go
     }
